@@ -1,4 +1,4 @@
-* Algorithm description
+* Dissolve distribution area
 * Distribution analysis
 * Hydro network dispersion
 * Alien species hydro network monitoring
@@ -10,7 +10,7 @@
 * Environment statistics
 * Watershed dispersion
 
-## Algorithm description
+## Dissolve distribution area
 <p>Dissolve distribution zones based on strategic ecological or geographic fields.</p>
 <h3>Input parameters</h3>
 <h4>Biodiversity field</h4>
@@ -20,6 +20,6 @@
 <h3>Outputs</h3>
 <h4>Dissolved distribution area</h4>
 <p>The output dissolved distribution area.</p>
-<br><p align="right">Algorithm author: Roberto Matellanes</p>
+
 
 
