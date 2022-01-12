@@ -10,7 +10,16 @@
 * Environment statistics
 * Watershed dispersion
 
-
-
+## Algorithm description
+<p>Dissolve distribution zones based on strategic ecological or geographic fields.</p>
+<h3>Input parameters</h3>
+<h4>Biodiversity field</h4>
+<p>The dissolve key field such a "specie", "country", "provider"...</p>
+<h4>Distribution species area from EASIN data</h4>
+<p>The EASIN distribution area.</p>
+<h3>Outputs</h3>
+<h4>Dissolved distribution area</h4>
+<p>The output dissolved distribution area.</p>
+<br><p align="right">Algorithm author: Roberto Matellanes</p>
 
 
